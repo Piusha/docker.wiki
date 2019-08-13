@@ -78,6 +78,6 @@ Docker Networks
 
 Create container network
 
-**Remove None **
+**Remove None**
 
 docker rmi $(docker images -f "dangling=true" -q)
