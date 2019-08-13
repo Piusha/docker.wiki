@@ -5,7 +5,7 @@ docker run [-d run as deamon] [--name custom name] <name> <localport:container_p
 docker run -d --name web1 80:80 nginx
 
 
-**2. See Docker containers **
+**2. See Docker containers**
 
 docker ps [ -a with all stopped continers]
 
@@ -22,20 +22,16 @@ docker run 80:80 nginx -v <Host DIR>:<nginx dir>
 
 sudo docker run --name mongo_iplaydeal  -p 27017:27017  -d mongo
 
-**6. Elasticsearch **
+**6. Elasticsearch**
 
 `docker run -d --name elas.loc -p 9200:9200  -Ediscovery.zen.minimum_master_nodes=1 elasticsearch`
-
-Projects
-`docker run --name nginx -p 8080:80 -v /your_code_directory:/data/www -d skiychan/nginx-php7`
-`docker run --name payment_dptc -p 8080:80 -v /Volumes/loc/Projects/apps/payment.dptc.loc:/data/www -d skiychan/nginx-php7`
-
 
 `docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=rootpass -d mysql:tag`
 
 `docker run --name mysql --link some-mysql:mysql -d application-that-uses-mysql`
 
 `sudo docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=rootpass -d mysql:5.7`
+
 `sudo docker run --name redis -d redis 6379:6379  172.17.0.2`
 
 `docker run -d --name=nginx-php-test1 -p=80:80 -v /Users/clarence/docker-data/nginx-php-1/www/default:/var/www/html skywidesoft/nginx-php7-fpm`
@@ -74,7 +70,7 @@ docker run -it --name ubuntu myubuntu bash
 docker inspect <container ID>
 
 
-Docker Networks
+**Docker Networks**
 
 Create container network
 
